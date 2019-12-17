@@ -33,22 +33,16 @@ This will run SaveSearcher with 2 gigabytes of RAM, and enables the G1 garbage c
 ## Examples
 
 ```
-java -jar savesearcher.jar --input=/home/daporkchop/.minecraft/saves/TestWorld/ --output=result.json --prettyPrintJson --avgheight
+java -jar savesearcher.jar --input=./world/ --output=./result/ --dim=-1 --block,id=minecraft:wool,meta=4
 ```
 
-This calculates the average height of the terrain in the overworld (dimension 0) of the world at `/home/daporkchop/.minecraft/saves/TestWorld/`, and saves it to `result.json`. The resulting JSON data will also be formatted (pretty-printed).
+This will search for yellow wool in the nether (dimension -1) of the world at `./world/`, and save the coordinates of each block it finds to a CSV file in the `result/` directory.
 
 ```
-java -jar savesearcher.jar --input=./world/ --output=result.json --dim=-1 --block,id=minecraft:wool,meta=4
+java -jar savesearcher.jar --input=./world/ --output=result/ --format=csv_gz --sign --doublechest --block,id=minecraft:bedrock,min=6 --block,id=minecraft:white_shulker_box --block,id=minecraft:sponge,meta=1 --block,id=buildcraftfactory:pump
 ```
 
-This will search for yellow wool in the nether (dimension -1) of the world at `./world/`, and save the coordinates of each block it finds to `result.json`.
-
-```
-java -jar savesearcher.jar --input=./world/ --output=result.json --prettyPrintJson --sign --doublechest --blockinrange,id=minecraft:bedrock,min=6 --block,id=minecraft:white_shulker_box --block,id=minecraft:sponge,meta=1 --block,id=buildcraftfactory:pump
-```
-
-This will obtain the following information from the overworld of the world at `./world/` and save all of it to `result.json`:
+This will obtain the following information from the overworld of the world at `./world/` and save all of it to separate, GZIP-compressed CSV files in the `result/` directory:
 - The location and contents of every sign (`minecraft:sign`) in the world
 - The location of every double chest (two neighboring `minecraft:chest` blocks) in the world
 - The location of every `minecraft:bedrock` block between (inclusive) y=6 and y=255 in the world
