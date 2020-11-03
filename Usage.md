@@ -1,6 +1,6 @@
 # Usage
 
-Before I begin, I just want to point out that SaveSearcher is distributed without warranty. If something breaks and your save is corrupted or your computer explodes, don't come running at me.
+Before I begin, I just want to point out that SaveSearcher is distributed without warranty. If something breaks and your save is corrupted or your computer explodes, don't come yelling at me.
 
 ## Requirements
 
