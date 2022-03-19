@@ -4,7 +4,7 @@ Before I begin, I just want to point out that SaveSearcher is distributed withou
 
 ## Requirements
 
-SaveSearcher requires that at least Java 8 is installed on your system (and on your `PATH`). If you don't have Java, download it [here](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
+SaveSearcher requires that Java 8 is installed on your system (and on your `PATH`). If you don't have Java, download it [here](https://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
 
 ## Compatibility
 
